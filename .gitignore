@@ -1,0 +1,20 @@
+# Environments & Dependencies
+.venv/
+node_modules/
+frontend/node_modules/
+.env
+
+# Build outputs
+dist/
+frontend/dist/
+
+# Python & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.joblib
+.ipynb_checkpoints/
+
+# System & IDE
+.DS_Store
+*.log

@@ -1,0 +1,15 @@
+{
+  "name": "pace-ev-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PACE - EV Charging Duration & Queue Prediction Dashboard",
+  "scripts": {
+    "dev:backend": "bash -c 'if [ -d .venv ]; then . .venv/bin/activate; fi; uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload'",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev": "concurrently -k -p \"[{name}]\" -n \"BACKEND,FRONTEND\" -c \"cyan,green\" \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

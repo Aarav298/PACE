@@ -1,0 +1,210 @@
+:root {
+  /* Neutral Student Palette */
+  --panel-bg: #1c1c1c;
+  --page-bg: #2b2b2b;
+  --card-bg: #222222;
+  --border-color: #666666;
+  --border-dark: #111111;
+
+  --text-main: #dddddd;
+  --text-sec: #aaaaaa;
+
+  /* Accent Colors */
+  --accent-green: #2e9e2e;
+  --accent-green-text: #3cc03c;
+  --accent-orange: #e08a00;
+  --btn-bg: #dddddd;
+
+  --font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family) !important;
+  letter-spacing: normal !important;
+  text-shadow: none !important;
+  transition: none !important;
+  animation: none !important;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: var(--page-bg);
+  color: var(--text-main);
+  font-family: var(--font-family);
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Panel */
+.student-panel {
+  background: var(--panel-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Card / Row / Bay / Stat Box */
+.student-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Plain HTML Default-like Button */
+.student-button {
+  background: var(--btn-bg);
+  color: #000000;
+  border: 2px outset #cccccc;
+  border-radius: 0 !important;
+  padding: 4px 10px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none !important;
+}
+
+.student-button:active {
+  border-style: inset;
+}
+
+/* Inputs */
+.student-input {
+  background: #222222;
+  color: #dddddd;
+  border: 1px solid var(--border-color);
+  border-radius: 0 !important;
+  padding: 6px 8px;
+  font-size: 13px;
+  outline: none;
+}
+
+.student-input:focus {
+  border-color: #999999;
+}
+
+/* City Tabs */
+.student-tab-default {
+  background: #444444;
+  color: #dddddd;
+  border: 1px solid var(--border-color);
+  border-radius: 0 !important;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.student-tab-active {
+  background: #dddddd;
+  color: #000000;
+  font-weight: bold;
+  border: 1px solid var(--border-color);
+  border-radius: 0 !important;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Badges: Square corners, 1px solid black border, solid flat fill */
+.badge-free {
+  background: var(--accent-green);
+  color: #ffffff;
+  border: 1px solid #000000;
+  border-radius: 0 !important;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.badge-busy {
+  background: var(--accent-orange);
+  color: #000000;
+  border: 1px solid #000000;
+  border-radius: 0 !important;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+/* Crude Progress Bar: 6px tall, #444 track, flat #ddd fill, 1px black border, square corners */
+.student-progress-track {
+  width: 100%;
+  height: 6px;
+  background: #444444;
+  border: 1px solid #000000;
+  border-radius: 0 !important;
+  overflow: hidden;
+}
+
+.student-progress-fill {
+  height: 100%;
+  background: #dddddd;
+  border-radius: 0 !important;
+}
+
+/* Map Markers: Flat green circles (#2e9e2e) with 2px solid #111 border, bold white number */
+.custom-station-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.student-marker-circle {
+  width: 32px;
+  height: 32px;
+  background: var(--accent-green);
+  border: 2px solid var(--border-dark);
+  border-radius: 50% !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 13px;
+  box-shadow: none !important;
+}
+
+.student-marker-circle.marker-wait {
+  background: var(--accent-orange);
+  color: #000000;
+}
+
+.user-gps-dot {
+  width: 12px;
+  height: 12px;
+  background: #e08a00;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1c1c1c;
+}
+::-webkit-scrollbar-thumb {
+  background: #555555;
+}
